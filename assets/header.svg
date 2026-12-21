@@ -1,0 +1,18 @@
+<svg width="900" height="200" viewBox="0 0 900 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .title { font: 700 38px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #F0F6FC; }
+    .subtitle { font: 400 18px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #8B949E; }
+    .eyebrow { font: 600 12px ui-monospace, SFMono-Regular, "SF Mono", Menlo, monospace; fill: #58A6FF; letter-spacing: 0.1em; }
+    .fade-in { animation: fadeIn 0.7s ease-out forwards; opacity: 0; }
+    .delay { animation-delay: 0.15s; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+
+  <rect width="900" height="200" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="1.5" />
+  <text x="48" y="54" class="eyebrow">BUILDING IN PUBLIC</text>
+  <text x="48" y="114" class="title fade-in">TheShadowNinja1 GMD</text>
+  <text x="48" y="152" class="subtitle fade-in delay">Frontend &amp; Full-Stack Engineer · Swift, JS, CSS &amp; macOS Tools</text>
+</svg>

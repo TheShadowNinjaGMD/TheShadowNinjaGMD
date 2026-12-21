@@ -1,0 +1,48 @@
+<svg width="900" height="110" viewBox="0 0 900 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="barClip">
+      <rect x="30" y="34" width="840" height="14" rx="7" />
+    </clipPath>
+    <style>
+      .label { font: 600 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #C9D1D9; }
+      .pct { font: 400 12px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #8B949E; }
+      .grow { transform-origin: 30px 0; animation: grow 1.2s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+      @keyframes grow {
+        from { transform: scaleX(0); }
+        to { transform: scaleX(1); }
+      }
+    </style>
+  </defs>
+
+  <rect width="900" height="110" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="1" />
+  <rect x="30" y="34" width="840" height="14" rx="7" fill="#21262D" />
+
+  <g clip-path="url(#barClip)" class="grow">
+    <rect x="30" y="34" width="386.4" height="14" fill="#F05138" />
+    <rect x="416.4" y="34" width="226.8" height="14" fill="#F7DF1E" />
+    <rect x="643.2" y="34" width="92.4" height="14" fill="#38BDF8" />
+    <rect x="735.6" y="34" width="92.4" height="14" fill="#E34F26" />
+    <rect x="828.0" y="34" width="16.8" height="14" fill="#34D399" />
+    <rect x="844.8" y="34" width="25.2" height="14" fill="#8B949E" />
+  </g>
+
+  <g transform="translate(30, 78)">
+    <circle cx="5" cy="-4" r="4.5" fill="#F05138" />
+    <text x="16" y="0" class="label">Swift <tspan class="pct">46%</tspan></text>
+
+    <circle cx="155" cy="-4" r="4.5" fill="#F7DF1E" />
+    <text x="166" y="0" class="label">JavaScript <tspan class="pct">27%</tspan></text>
+
+    <circle cx="335" cy="-4" r="4.5" fill="#38BDF8" />
+    <text x="346" y="0" class="label">CSS <tspan class="pct">11%</tspan></text>
+
+    <circle cx="465" cy="-4" r="4.5" fill="#E34F26" />
+    <text x="476" y="0" class="label">HTML <tspan class="pct">11%</tspan></text>
+
+    <circle cx="605" cy="-4" r="4.5" fill="#34D399" />
+    <text x="616" y="0" class="label">Shell <tspan class="pct">2%</tspan></text>
+
+    <circle cx="725" cy="-4" r="4.5" fill="#8B949E" />
+    <text x="736" y="0" class="label">Other <tspan class="pct">3%</tspan></text>
+  </g>
+</svg>
